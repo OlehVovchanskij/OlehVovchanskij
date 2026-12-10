@@ -41,8 +41,12 @@ Currently a **Full Stack Engineer at Insiders** in Lviv, shipping product featur
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=OlehVovchanskij&show_icons=true&include_all_commits=true&count_private=true&theme=github_dark&hide_border=true&bg_color=0D1117" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OlehVovchanskij&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117" alt="Top languages" />
+  <img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub stats" />
+  <img height="170" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img width="90%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Contributions" />
 </p>
 
 <p align="center">
@@ -51,8 +55,8 @@ Currently a **Full Stack Engineer at Insiders** in Lviv, shipping product featur
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OlehVovchanskij/OlehVovchanskij/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/OlehVovchanskij/OlehVovchanskij/output/snake.svg" alt="Contribution snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/OlehVovchanskij/OlehVovchanskij/raw/output/snake-dark.svg?v=2" />
+    <img src="https://github.com/OlehVovchanskij/OlehVovchanskij/raw/output/snake.svg?v=2" alt="Contribution snake" />
   </picture>
 </p>
 
